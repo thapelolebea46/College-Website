@@ -7,20 +7,19 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false); // renamed
   const menuRef = useRef(null);
 
-  const toggleMenu = () => {
-    setMenuOpen(!menuOpen);
-  };
+  
 
   // Close menu when clicking outside
   useEffect(() => {
     const handleClickOutside = (event) => {
+      setMenuOpen(false);
       if (menuRef.current && !menuRef.current.contains(event.target)) {
         setMenuOpen(false);
       }
     };
     document.addEventListener("mousedown", handleClickOutside);
     return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
+  });
 
   // Close menu on scroll
   useEffect(() => {

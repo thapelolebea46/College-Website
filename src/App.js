@@ -5,8 +5,6 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Hero from './components/Hero';
 import Campuses from './components/Campuses';
-import CampusDetails from './components/CampusDetails';
-import FacultyDetails from './components/FacultyDetails';
 import FacultyTable from "./components/FacultyTable";
 import FacultyCourses from './components/FacultyCourses';
 import About from './components/About';
