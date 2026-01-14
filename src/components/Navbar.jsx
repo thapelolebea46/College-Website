@@ -57,7 +57,7 @@ const Navbar = () => {
 <li><Link to="/campuses">Campuses</Link></li>
 
 
-<li><Link to="/contacts">Contacts</Link></li>
+<li><Link to="/contact">Contacts</Link></li>
 
 
 <li className="apply-btn">

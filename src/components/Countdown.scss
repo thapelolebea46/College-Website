@@ -1,0 +1,45 @@
+.countdown {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
+
+  h4 {
+    color: #c62828;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+}
+
+.time-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+
+  div {
+    background: #111;
+    color: #fff;
+    padding: 12px 14px;
+    border-radius: 10px;
+    min-width: 70px;
+
+    span {
+      font-size: 1.5rem;
+      font-weight: 700;
+      display: block;
+    }
+
+    small {
+      font-size: 0.7rem;
+      letter-spacing: 1px;
+      opacity: 0.8;
+    }
+  }
+}
+
+.countdown.expired {
+  background: #ffe6e6;
+  color: #c62828;
+  font-weight: 700;
+}

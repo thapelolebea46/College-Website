@@ -12,6 +12,8 @@ import FacultyCourses from './components/FacultyCourses';
 import About from './components/About';
 import Fees from './components/Fees';
 import Admissions from './components/Admissions';
+import Deadlines from './components/Deadlines';
+import Contact from './components/Contact';
 
 function App() {
   return (
@@ -20,7 +22,10 @@ function App() {
       <Navbar/>       
         <Routes>
           <Route path="/" element={<Hero/>}/>
+          <Route path="/deadlines" element={<Deadlines/>}/>
+          <Route path="/contact" element={<Contact/>}/>
           <Route path="/about" element={<About/>}/>
+
           <Route path="/campuses" element={<Campuses/>}/>
           <Route path="/admissions" element={<Admissions/>}/>
             <Route path="/faculties" element={<FacultyTable />} />

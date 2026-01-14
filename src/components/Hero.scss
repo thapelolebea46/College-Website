@@ -97,3 +97,47 @@ $dark-purple: #3d1b5f;
     }
   }
 }
+
+.deadlines {
+  display: inline-block;
+  text-decoration: none;
+  padding: 14px 40px;
+  border-radius: 30px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  color: #000;
+  background: red;
+  border: 2px solid #000;
+  animation: blink-bg 1.2s infinite;
+  transition: transform 0.2s ease;
+}
+
+.deadlines:hover {
+  transform: scale(1.05);
+}
+
+/* Blinking animation */
+@keyframes blink-bg {
+  0% {
+    background: red;
+    color: #000;
+  }
+  50% {
+    background: #fff;
+    color: #000;
+  }
+  100% {
+    background: red;
+    color: #000;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .deadlines {
+    width: 100%;
+    text-align: center;
+    padding: 14px 0;
+  }
+}
