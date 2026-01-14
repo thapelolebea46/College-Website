@@ -1,0 +1,91 @@
+$primary-purple: #5b2d8b;
+$light-purple: #f2e9fb;
+$dark-purple: #3d1b5f;
+
+.campuses {
+  padding: 80px 20px;
+  background: #faf7fd;
+  text-align: center;
+
+  h2 {
+    font-size: 2.2rem;
+    color: $dark-purple;
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    color: #666;
+    margin-bottom: 50px;
+  }
+
+  &__grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+  }
+}
+
+.campus-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+
+  .icon {
+    font-size: 2rem;
+    color: $primary-purple;
+    margin-bottom: 15px;
+  }
+
+  h3 {
+    color: $dark-purple;
+    margin-bottom: 5px;
+  }
+
+  .location {
+    display: block;
+    font-size: 0.9rem;
+    color: $primary-purple;
+    margin-bottom: 15px;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+  }
+
+  /* Hover effect only feels good on desktop */
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(91, 45, 139, 0.25);
+  }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .campuses__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: row format */
+@media (max-width: 768px) {
+  .campuses {
+    padding: 60px 15px;
+  }
+
+  .campuses__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .campus-card {
+    &:hover {
+      transform: none; // no scaling jump on mobile
+    }
+  }
+}

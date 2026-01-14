@@ -1,0 +1,97 @@
+.fees-container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+
+  h1 {
+    color: #5b2d8b;
+    margin-bottom: 15px;
+  }
+
+  .fees-intro {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+}
+
+.fees-table-wrapper {
+  overflow-x: auto;
+}
+
+.fees-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(91, 45, 139, 0.1);
+  overflow: hidden;
+
+  th,
+  td {
+    padding: 14px 16px;
+    text-align: left;
+  }
+
+  th {
+    background: #5b2d8b;
+    color: #fff;
+    font-weight: 600;
+  }
+
+  td {
+    border-bottom: 1px solid #eee;
+    color: #333;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  tr:hover {
+    background: #faf7fd;
+  }
+}
+
+.fees-cta {
+  margin-top: 40px;
+}
+
+.fee-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: linear-gradient(135deg, #5b2d8b, #7a3fc4);
+  color: #fff;
+  padding: 14px 42px;
+  border-radius: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 6px 18px rgba(91, 45, 139, 0.3);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(135deg, #4a2373, #6933a5);
+    box-shadow: 0 10px 24px rgba(91, 45, 139, 0.4);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+@media (max-width: 768px) {
+  .fees-table th,
+  .fees-table td {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+
+  .fee-btn {
+    width: 100%;
+    padding: 14px 0;
+  }
+}

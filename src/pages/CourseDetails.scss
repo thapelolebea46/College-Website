@@ -1,0 +1,158 @@
+.course-details {
+  .hero-section {
+    background: linear-gradient(135deg, $primary-color 0%, lighten($primary-color, 10%) 100%);
+    color: white;
+    padding: $spacing-xl 0;
+  }
+
+  .course-header {
+    h1 {
+      color: white;
+      margin: $spacing-sm 0;
+    }
+  }
+
+  .course-meta {
+    display: flex;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-sm;
+  }
+
+  .course-category,
+  .course-level {
+    padding: 0.5rem 1rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.875rem;
+  }
+
+  .course-description {
+    font-size: 1.25rem;
+    margin-bottom: $spacing-md;
+    opacity: 0.9;
+  }
+
+  .course-duration {
+    font-size: 1.125rem;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .course-content {
+    @include responsive(lg) {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: $spacing-lg;
+    }
+  }
+
+  .course-section {
+    margin-bottom: $spacing-xl;
+    
+    h2 {
+      color: $primary-color;
+      margin-bottom: $spacing-md;
+      border-bottom: 2px solid $gray-light;
+      padding-bottom: $spacing-sm;
+    }
+  }
+
+  .requirements-list {
+    list-style: none;
+    padding-left: $spacing-md;
+
+    li {
+      margin-bottom: $spacing-sm;
+      position: relative;
+
+      &:before {
+        content: '✓';
+        color: $secondary-color;
+        position: absolute;
+        left: -1.5rem;
+        font-weight: bold;
+      }
+    }
+  }
+
+  .curriculum-grid,
+  .career-grid {
+    display: grid;
+    gap: $spacing-md;
+
+    @include responsive(sm) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .module-card,
+  .career-card {
+    @include card;
+    padding: $spacing-md;
+
+    h4 {
+      color: $primary-color;
+      margin-bottom: 0;
+    }
+  }
+
+  .module-number {
+    font-size: 0.875rem;
+    color: $secondary-color;
+    font-weight: 600;
+    margin-bottom: $spacing-xs;
+  }
+
+  .action-card {
+    @include card;
+    padding: $spacing-md;
+    position: sticky;
+    top: $spacing-lg;
+  }
+
+  .action-buttons {
+    display: grid;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-lg;
+  }
+
+  .btn-block {
+    width: 100%;
+  }
+
+  .quick-info {
+    .info-item {
+      display: flex;
+      justify-content: space-between;
+      padding: $spacing-sm 0;
+      border-bottom: 1px solid $gray-light;
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    .info-label {
+      color: $gray-medium;
+      font-weight: 500;
+    }
+
+    .info-value {
+      color: $dark-color;
+      font-weight: 600;
+    }
+  }
+
+  .error-message {
+    text-align: center;
+    padding: $spacing-xl 0;
+
+    h2 {
+      color: $accent-color;
+    }
+
+    p {
+      margin-bottom: $spacing-lg;
+    }
+  }
+}

@@ -1,0 +1,124 @@
+.about-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
+
+  h2 {
+    color: #5b2d8b;
+    margin-bottom: 15px;
+  }
+
+  .college-info {
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 1rem;
+  }
+
+  .carousel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .slide {
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+
+      img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+      }
+
+      .faculty-info {
+        margin-top: 15px;
+        background: #faf7fd;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(91, 45, 139, 0.1);
+
+        h3 {
+          color: #3d1b5f;
+          margin-bottom: 10px;
+        }
+
+        p {
+          color: #555;
+          font-size: 0.95rem;
+        }
+      }
+    }
+
+    button {
+      background: #5b2d8b;
+      color: #fff;
+      border: none;
+      font-size: 2rem;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 50%;
+      margin: 0 10px;
+      transition: background 0.3s;
+
+      &:hover {
+        background: #3d1b5f;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .carousel {
+      flex-direction: column;
+
+      .slide {
+        img {
+          height: 250px; // smaller for mobile
+        }
+
+        .faculty-info {
+          padding: 10px;
+          font-size: 0.9rem;
+        }
+      }
+
+      button {
+        margin: 15px 0;
+        font-size: 1.8rem;
+        padding: 8px 12px;
+      }
+    }
+
+    .college-info {
+      font-size: 0.95rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .carousel {
+      .slide {
+        img {
+          height: 200px; // smaller for small phones
+        }
+
+        .faculty-info {
+          padding: 8px;
+          font-size: 0.85rem;
+        }
+      }
+
+      button {
+        font-size: 1.5rem;
+        padding: 6px 10px;
+      }
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+  }
+}

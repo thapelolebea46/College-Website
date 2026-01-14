@@ -1,0 +1,73 @@
+.faculty-table-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+
+  h2 {
+    text-align: center;
+    color: #5b2d8b;
+    margin-bottom: 25px;
+  }
+
+  .faculty-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Arial', sans-serif;
+
+    th, td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f3ecfb;
+      color: #3d1b5f;
+    }
+
+    .faculty-row {
+      cursor: pointer;
+      transition: all 0.3s;
+
+      &:hover {
+        background-color: #f9f6fd;
+        transform: translateX(5px);
+
+        .arrow-icon {
+          transform: translateX(5px);
+          color: #3d1b5f;
+        }
+      }
+
+      td {
+        transition: all 0.3s;
+      }
+    }
+
+    .arrow-icon {
+      font-size: 1.2rem;
+      transition: all 0.3s;
+      color: #5b2d8b;
+    }
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .faculty-table {
+    th, td {
+      padding: 10px;
+      font-size: 0.9rem;
+    }
+
+    .faculty-row {
+      &:hover {
+        transform: none;
+
+        .arrow-icon {
+          transform: none;
+        }
+      }
+    }
+  }
+}

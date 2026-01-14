@@ -1,0 +1,91 @@
+.admissions-container {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 20px;
+  padding-top: 200px;
+  text-align: center;
+
+  h1 {
+    color: #5b2d8b;
+    margin-bottom: 15px;
+  }
+
+  .admissions-intro {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+}
+
+.admissions-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 30px;
+}
+
+.admissions-btn {
+  width: 100%;
+  max-width: 360px;
+  text-decoration: none;
+  background: linear-gradient(135deg, #5b2d8b, #7a3fc4);
+  color: #fff;
+  padding: 16px 0;
+  border-radius: 35px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(91, 45, 139, 0.3);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(135deg, #4a2373, #6933a5);
+    box-shadow: 0 10px 24px rgba(91, 45, 139, 0.4);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.admissions-btn.outline {
+  background: #fff;
+  color: #5b2d8b;
+  border: 2px solid #5b2d8b;
+
+  &:hover {
+    background: #faf7fd;
+    color: #3d1b5f;
+  }
+}
+
+@media (max-width: 768px) {
+  .admissions-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .admissions-btn {
+    max-width: 100%;
+    flex: 1 1 45%;
+    padding: 14px 0;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .admissions-btn {
+    flex: 1 1 100%;
+  }
+}
+
+.btn-icon {
+  margin-right: 12px;
+  font-size: 1.1rem;
+}

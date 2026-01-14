@@ -1,0 +1,143 @@
+// Colors
+$primary-color: #1a365d; // Dark blue
+$secondary-color: #2d6bc4; // Medium blue
+$accent-color: #e63946; // Red for CTAs
+$light-color: #f8f9fa;
+$dark-color: #343a40;
+$gray-light: #e9ecef;
+$gray-medium: #6c757d;
+$gray-dark: #495057;
+
+// Typography
+$font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$font-heading: 'Georgia', 'Times New Roman', Times, serif;
+
+// Spacing
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 2rem;
+$spacing-lg: 3rem;
+$spacing-xl: 4rem;
+
+// Breakpoints
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+// Shadows
+$shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+$shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+$shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+.header {
+  background-color: white;
+  box-shadow: $shadow-sm;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  &__content {
+    padding: $spacing-sm 0;
+  }
+
+  &__logo {
+    color: $primary-color;
+    text-decoration: none;
+
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 0;
+      
+     
+    }
+  }
+
+  &__tagline {
+    font-size: 0.875rem;
+    color: $gray-medium;
+    font-style: italic;
+  }
+
+  &__hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    
+   
+
+    span {
+      display: block;
+      height: 3px;
+      width: 100%;
+      background-color: $primary-color;
+      transition: all 0.3s ease;
+      border-radius: 2px;
+    }
+
+    &.active {
+      span:nth-child(1) {
+        transform: rotate(45deg) translate(6px, 6px);
+      }
+      
+      span:nth-child(2) {
+        opacity: 0;
+      }
+      
+      span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+      }
+    }
+  }
+
+  &__nav {
+   
+
+    &.active {
+      display: block;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: white;
+      box-shadow: $shadow-md;
+      padding: $spacing-sm;
+    }
+
+    &:not(.active) {
+      @media (max-width: $breakpoint-md ) {
+        display: none;
+      }
+    }
+  }
+
+  &__nav-list {
+    list-style: none;
+    
+   
+  }
+
+  &__nav-item {
+    margin-bottom: $spacing-sm;
+    
+   
+  }
+
+  &__nav-link {
+    color: $dark-color;
+    font-weight: 500;
+    padding: $spacing-xs $spacing-sm;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      color: $secondary-color;
+      background-color: $gray-light;
+    }
+  }
+}

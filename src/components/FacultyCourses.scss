@@ -1,0 +1,122 @@
+.faculty-courses-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
+
+  .faculty-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  .course-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    .course-item {
+      background: #faf7fd;
+      padding: 12px 15px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(91,45,139,0.1);
+      transition: transform 0.2s;
+
+      &:hover {
+        transform: scale(1.02);
+        background: #f3ecfb;
+      }
+    }
+  }
+
+  .course-details {
+    text-align: left;
+
+    button {
+      background: #5b2d8b;
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 20px;
+
+      &:hover {
+        background: #3d1b5f;
+      }
+    }
+
+    h2 {
+      color: #5b2d8b;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin: 5px 0;
+    }
+
+    .curriculum-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+
+      th, td {
+        border: 1px solid #ddd;
+        padding: 8px;
+      }
+
+      th {
+        background: #5b2d8b;
+        color: #fff;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .faculty-image {
+      max-height: 200px;
+    }
+  }
+}
+.fee-cta {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.fee-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: linear-gradient(135deg, #5b2d8b, #7a3fc4);
+  color: #fff;
+  padding: 14px 42px;
+  border-radius: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 6px 18px rgba(91, 45, 139, 0.3);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(135deg, #4a2373, #6933a5);
+    box-shadow: 0 10px 24px rgba(91, 45, 139, 0.4);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+@media (max-width: 768px) {
+  .fee-btn {
+    width: 100%;
+    padding: 14px 0;
+  }
+}

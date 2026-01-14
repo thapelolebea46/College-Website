@@ -1,0 +1,71 @@
+.campus-details {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px 20px;
+  background: #faf7fd;
+  border-radius: 16px;
+  position: relative;
+
+  .close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #5b2d8b;
+  }
+
+  h1 {
+    color: #3d1b5f;
+    margin-bottom: 15px;
+  }
+
+  .info p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #555;
+    margin-bottom: 10px;
+  }
+
+  h3 {
+    margin: 20px 0 15px 0;
+    color: #5b2d8b;
+  }
+
+  .faculties {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+
+    .faculty-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      font-weight: 600;
+      color: #3d1b5f;
+      transition: transform 0.3s, box-shadow 0.3s;
+
+      &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(91, 45, 139, 0.25);
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .faculties {
+      grid-template-columns: 1fr;
+
+      .faculty-card {
+        &:hover {
+          transform: none;
+          box-shadow: none;
+        }
+      }
+    }
+  }
+}
