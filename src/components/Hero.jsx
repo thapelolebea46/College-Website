@@ -21,6 +21,7 @@ const Hero = () => {
         <div className="hero__buttons">
           <Link to="/apply" className="btn primary">Apply Now</Link>
           <Link to="/faculties" className="btn secondary">Explore Courses</Link>
+          <Link to="/deadlines" className="deadlines">DEADLINES</Link>
         </div>
       </div>
     </section>
