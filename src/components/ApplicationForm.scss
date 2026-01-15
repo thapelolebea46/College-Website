@@ -1,0 +1,141 @@
+.application-container {
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+
+  div {
+    flex: 1;
+    padding: 10px;
+    font-size: 0.9rem;
+    border-bottom: 3px solid #ddd;
+  }
+
+  .active {
+    border-color: #5b2d8b;
+    font-weight: bold;
+    color: #5b2d8b;
+  }
+}
+
+.form-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+
+  h3 {
+    margin-bottom: 20px;
+    color: #3d1b5f;
+  }
+
+  input,
+  select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+  }
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.primary {
+  background: #5b2d8b;
+  color: #fff;
+}
+
+.secondary {
+  background: #ddd;
+}
+
+.loading {
+  margin-top: 40px;
+
+  .spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #ccc;
+    border-top: 4px solid #5b2d8b;
+    border-radius: 50%;
+    margin: auto;
+    animation: spin 1s linear infinite;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.success {
+  margin-top: 60px;
+  color: #2e7d32;
+
+  svg {
+    font-size: 60px;
+    margin-bottom: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .buttons {
+    flex-direction: column;
+  }
+}
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #eee;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #5b2d8b, #7c4dff);
+  transition: width 0.4s ease;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  margin-top: 15px;
+
+  label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+  }
+
+  input {
+    accent-color: #5b2d8b;
+  }
+}

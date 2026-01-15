@@ -26,8 +26,7 @@ const Footer = () => {
   <h4>Quick Links</h4>
   <ul>
     <li><Link to="/">Home</Link></li>
-    <li><Link to="/courses">Courses</Link></li>
-    <li><Link to="/qualifications">Qualifications</Link></li>
+    <li><Link to="/faculties">Courses</Link></li>
     <li><Link to="/admissions">Admissions</Link></li>
     <li><Link to="/apply">Online Application</Link></li>
     <li><Link to="/contact">Contact Us</Link></li>
@@ -39,12 +38,12 @@ const Footer = () => {
       <div className="footer__col">
   <h4>Study Fields</h4>
   <ul>
-    <li><Link to="/engineering">Engineering Studies</Link></li>
-    <li><Link to="/it">Information Technology</Link></li>
-    <li><Link to="/business">Business Management</Link></li>
-    <li><Link to="/hospitality">Hospitality & Tourism</Link></li>
-    <li><Link to="/education">Education & ECD</Link></li>
-    <li><Link to="/logistics">Logistics & Supply Chain</Link></li>
+    <li><Link to="/faculty/Engineering Studies">Engineering Studies</Link></li>
+    <li><Link to="/faculty/Information Technology">Information Technology</Link></li>
+    <li><Link to="/faculty/Business Management">Business Management</Link></li>
+    <li><Link to="/faculty/Hospitality & Tourism">Hospitality & Tourism</Link></li>
+    <li><Link to="/faculty/Education & ECD">Education & ECD</Link></li>
+    <li><Link to="/faculty/Logistics & Supply Chain">Logistics & Supply Chain</Link></li>
   </ul>
 </div>
 

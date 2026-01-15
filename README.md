@@ -1,70 +1,194 @@
-# Getting Started with Create React App
+# 🎓 Academic Excellence College Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive college website built with **React** and **SCSS**, designed to showcase academic offerings, manage student applications, registrations, and provide essential information for prospective and current students.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Project Overview
 
-### `npm start`
+The **Academic Excellence College Website** is a frontend-focused academic platform that simulates a real South African college system. It provides a seamless user experience across desktop and mobile devices and follows modern UI/UX practices used by higher education institutions.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project currently focuses on **frontend functionality only**, with mock data and simulated workflows. It is structured to allow easy backend integration in the future.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🚀 Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🏫 General
 
-### `npm run build`
+* Fully responsive design (desktop, tablet, mobile)
+* Purple-themed professional academic UI
+* Mobile-friendly navigation with hamburger menu
+* Smooth animations and user feedback
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🧭 Navigation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Responsive navbar with:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+  * Click-outside & scroll-to-close behavior (mobile)
+  * React Router navigation
+* Important blinking **DEADLINES** call-to-action
 
-### `npm run eject`
+### 📚 Faculties & Courses
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* Faculty listing in tabular format
+* Course listings per faculty
+* Course detail view with:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+  * NQF levels (4–6)
+  * Intended audience
+  * Admission requirements
+  * Duration
+  * Curriculum tables (credits, semester/year)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 🏫 Campuses
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Four South African campuses
+* Campus cards with hover effects
+* Modal-based campus details
+* Faculty display per campus
 
-## Learn More
+### 📝 Applications
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+* Multi-step online application form:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+  * Personal Information
+  * Educational Details
+  * Course Selection
+* Progress bar indicator
+* Validation per step
+* Mock submission with animation and success feedback
 
-### Code Splitting
+### 🧾 Registration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* Student registration form:
 
-### Analyzing the Bundle Size
+  * Student number & full names
+  * Course selection
+  * Module selection
+* Automatic fee calculation
+* Mock banking details
+* Submission animation and success confirmation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 📊 Status Checking
 
-### Making a Progressive Web App
+* Application status checker
+* Mock statuses:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+  * Pending
+  * Approved
+  * Rejected
+* Loading animation and professional status display
 
-### Advanced Configuration
+### 💰 Study Fees
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+* Faculty-based fee breakdown
+* Registration fees
+* Monthly & yearly estimates
+* Responsive table layout
+* Apply navigation call-to-action
 
-### Deployment
+### ⏳ Deadlines
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+* Application deadlines
+* Registration deadlines
+* Registration fee end dates
+* Countdown timers for each deadline
 
-### `npm run build` fails to minify
+### 📞 Contact
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+* Campus-specific contact details
+* Dedicated application & registration contact information
+* Responsive card layout
+
+---
+
+## 🛠️ Tech Stack
+
+* **React**
+* **React Router DOM**
+* **SCSS (Sass)**
+* **React Icons**
+* **JavaScript (ES6+)**
+
+---
+
+## 📁 Project Structure (Simplified)
+
+```bash
+src/
+│── components/
+│   ├── Navbar.jsx
+│   ├── Countdown.jsx
+│   └── ...
+│
+│── data/
+│   ├── faculties.js
+│   ├── coursesData.js
+│   └── campuses.js
+│
+│
+│
+│── App.jsx
+│── main.jsx
+```
+
+---
+
+## ▶️ Getting Started
+
+### 1️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+### 2️⃣ Run the Project
+
+```bash
+npm run dev
+```
+
+### 3️⃣ Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 📌 Notes
+
+* This project is **frontend-only**.
+* All submissions, statuses, and calculations are **mocked**.
+* Designed for easy backend integration (Node, Firebase, Java, etc.).
+
+---
+
+## 🔮 Future Enhancements
+
+* Backend integration (applications, registration, payments)
+* Admin dashboard
+* File uploads (ID, results, proof of payment)
+* Email & SMS notifications
+* PDF generation for invoices & confirmations
+* Role-based authentication (Admin / Student)
+
+---
+
+## 👨‍💻 Author
+
+**Thapelo Lebea**
+**thapelolebea@gmail.com**
+**0734180319**
+Aspiring Full-Stack Developer
+South Africa 🇿🇦
+
+---
+
+## 📄 License
+
+This project is for educational and portfolio purposes.
+
+---
+

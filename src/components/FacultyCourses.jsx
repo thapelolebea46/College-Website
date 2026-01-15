@@ -112,6 +112,11 @@ const FacultyCourses = () => {
         FEE QUOTATION
       </Link>
     </div>
+      <div className="fee-cta">
+      <Link to="/apply" className="fee-btn">
+        APPLY
+      </Link>
+    </div>
   </div>
 )}
 

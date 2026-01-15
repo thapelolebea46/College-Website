@@ -23,7 +23,7 @@ const Countdown = ({ targetDate, label }) => {
     }, 1000);
 
     return () => clearInterval(timer);
-  }, []);
+  });
 
   if (!timeLeft) {
     return <div className="countdown expired">⛔ {label} Closed</div>;
