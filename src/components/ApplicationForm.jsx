@@ -111,7 +111,7 @@ const ApplicationForm = () => {
 
               <select name="faculty" onChange={handleChange}>
                 <option value="">Select Faculty</option>
-                <option>Engineering Studies</option>
+                <option>Thapelo Studies</option>
                 <option>Information Technology</option>
                 <option>Business Management</option>
                 <option>Hospitality & Tourism</option>
